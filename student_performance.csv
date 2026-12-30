@@ -1,0 +1,401 @@
+student_id,subject_focus,preferred_style,study_hours_per_week,attendance_pct,previous_gpa,assignments_completed_pct,lms_logins_per_week,quiz_avg_score,participation_score,final_score,performance_tier
+STU-1001,Mathematics,Reading/Writing,11.1,87.3,3.02,73.3,4,75.3,7.5,100.0,Excelling
+STU-1002,Data Science,Reading/Writing,6.7,88.3,2.89,83.5,8,39.9,3.3,100.0,Excelling
+STU-1003,Computer Science,Kinesthetic,12.2,85.3,2.4,87.2,5,60.2,5.0,100.0,Excelling
+STU-1004,Physics,Kinesthetic,10.1,65.0,2.92,75.9,4,83.6,3.5,100.0,Excelling
+STU-1005,Physics,Kinesthetic,2.2,54.3,2.59,100.0,4,91.0,7.0,98.0,Excelling
+STU-1006,Physics,Reading/Writing,13.7,82.7,2.31,93.1,5,89.5,6.8,100.0,Excelling
+STU-1007,Data Science,Auditory,10.9,76.3,3.28,74.2,12,51.7,6.1,100.0,Excelling
+STU-1008,Computer Science,Kinesthetic,11.2,87.5,3.22,89.3,9,78.2,10.0,100.0,Excelling
+STU-1009,Data Science,Auditory,2.7,90.4,2.02,100.0,10,88.2,8.1,100.0,Excelling
+STU-1010,Computer Science,Auditory,6.9,83.7,2.93,100.0,11,50.8,8.5,100.0,Excelling
+STU-1011,Computer Science,Kinesthetic,5.8,91.1,3.55,59.6,16,73.9,5.1,100.0,Excelling
+STU-1012,Physics,Kinesthetic,13.0,84.8,3.58,64.1,19,77.8,5.0,100.0,Excelling
+STU-1013,Literature,Auditory,9.4,88.4,3.56,100.0,12,69.8,7.1,100.0,Excelling
+STU-1014,Computer Science,Reading/Writing,11.7,73.5,3.02,62.1,14,48.1,7.3,100.0,Excelling
+STU-1015,Physics,Kinesthetic,6.8,79.8,2.54,58.2,16,69.4,3.3,100.0,Excelling
+STU-1016,Mathematics,Kinesthetic,4.0,84.4,2.4,70.7,15,69.4,6.6,100.0,Excelling
+STU-1017,Mathematics,Visual,8.2,91.8,3.19,84.3,3,71.9,7.0,100.0,Excelling
+STU-1018,Data Science,Reading/Writing,1.8,77.3,3.21,76.5,21,66.1,6.6,100.0,Excelling
+STU-1019,Data Science,Visual,11.8,88.3,3.71,68.2,4,67.8,5.4,100.0,Excelling
+STU-1020,Computer Science,Kinesthetic,9.2,78.8,3.6,67.9,9,73.4,5.9,100.0,Excelling
+STU-1021,Data Science,Visual,10.9,80.6,2.93,67.3,14,80.2,6.6,100.0,Excelling
+STU-1022,Computer Science,Kinesthetic,5.6,92.0,2.32,64.8,9,69.7,7.2,100.0,Excelling
+STU-1023,Computer Science,Visual,13.6,58.1,2.82,100.0,6,68.3,8.2,100.0,Excelling
+STU-1024,Physics,Auditory,12.6,66.4,3.12,82.5,20,75.3,9.2,100.0,Excelling
+STU-1025,Computer Science,Visual,11.1,64.2,2.89,91.3,2,47.1,6.4,100.0,Excelling
+STU-1026,Literature,Kinesthetic,3.5,54.0,2.68,70.7,6,80.7,6.1,100.0,Excelling
+STU-1027,Physics,Auditory,7.1,73.9,3.14,75.2,21,74.0,7.9,100.0,Excelling
+STU-1028,Computer Science,Reading/Writing,1.6,91.0,2.72,67.3,16,74.6,8.2,100.0,Excelling
+STU-1029,Physics,Visual,3.0,78.6,2.65,38.2,2,87.5,6.1,100.0,Excelling
+STU-1030,Data Science,Auditory,9.9,84.4,3.17,57.3,16,46.7,8.6,100.0,Excelling
+STU-1031,Computer Science,Kinesthetic,10.7,95.1,2.78,50.8,21,46.4,9.0,100.0,Excelling
+STU-1032,Literature,Kinesthetic,13.6,97.9,3.13,44.3,3,77.8,9.6,100.0,Excelling
+STU-1033,Physics,Visual,5.2,81.2,3.15,60.1,9,73.9,10.0,100.0,Excelling
+STU-1034,Data Science,Auditory,5.8,98.2,2.37,97.9,10,76.4,5.3,100.0,Excelling
+STU-1035,Literature,Auditory,7.1,83.1,2.74,77.3,3,67.5,7.0,99.7,Excelling
+STU-1036,Physics,Reading/Writing,3.5,72.0,3.79,97.4,5,83.3,7.0,100.0,Excelling
+STU-1037,Mathematics,Reading/Writing,2.7,74.9,2.36,84.2,4,87.1,6.8,100.0,Excelling
+STU-1038,Data Science,Visual,7.2,64.2,1.84,89.7,4,80.8,5.7,100.0,Excelling
+STU-1039,Mathematics,Kinesthetic,3.9,71.3,1.98,64.5,9,70.3,4.0,100.0,Excelling
+STU-1040,Physics,Visual,9.7,77.7,3.02,85.9,10,44.5,7.2,100.0,Excelling
+STU-1041,Literature,Auditory,6.7,91.6,3.02,88.9,5,84.8,5.5,100.0,Excelling
+STU-1042,Physics,Kinesthetic,11.8,100.0,2.94,69.4,7,91.1,7.2,100.0,Excelling
+STU-1043,Data Science,Reading/Writing,10.1,65.4,3.67,86.4,5,83.0,5.4,100.0,Excelling
+STU-1044,Physics,Auditory,5.1,86.7,1.53,86.5,17,61.7,4.8,100.0,Excelling
+STU-1045,Computer Science,Kinesthetic,11.8,69.5,3.22,69.8,5,83.4,7.5,100.0,Excelling
+STU-1046,Computer Science,Auditory,11.5,87.7,3.86,61.2,20,86.0,7.3,100.0,Excelling
+STU-1047,Physics,Reading/Writing,6.0,80.4,2.38,60.2,12,95.8,8.2,100.0,Excelling
+STU-1048,Mathematics,Visual,4.7,60.0,2.79,79.3,17,61.7,10.0,98.1,Excelling
+STU-1049,Physics,Visual,9.9,93.1,2.59,82.9,14,70.8,7.6,100.0,Excelling
+STU-1050,Physics,Auditory,2.8,74.7,2.51,66.1,6,84.5,8.0,100.0,Excelling
+STU-1051,Literature,Reading/Writing,3.6,75.6,2.82,78.4,13,74.8,4.8,100.0,Excelling
+STU-1052,Mathematics,Kinesthetic,1.1,69.2,3.79,86.6,6,58.4,4.4,96.6,Excelling
+STU-1053,Literature,Auditory,11.2,74.1,4.0,87.3,3,79.8,10.0,100.0,Excelling
+STU-1054,Physics,Kinesthetic,9.6,87.1,2.82,100.0,6,82.1,5.2,100.0,Excelling
+STU-1055,Data Science,Reading/Writing,10.2,79.7,4.0,97.2,6,75.2,4.9,100.0,Excelling
+STU-1056,Physics,Visual,11.1,85.9,3.02,63.0,3,77.1,6.9,100.0,Excelling
+STU-1057,Computer Science,Reading/Writing,7.0,86.3,3.96,100.0,1,70.4,6.8,100.0,Excelling
+STU-1058,Literature,Reading/Writing,8.4,97.8,2.95,70.0,20,94.7,5.2,100.0,Excelling
+STU-1059,Computer Science,Auditory,2.8,77.9,3.07,93.7,11,61.4,6.4,100.0,Excelling
+STU-1060,Mathematics,Auditory,2.5,64.3,3.2,79.0,9,65.8,9.5,100.0,Excelling
+STU-1061,Data Science,Auditory,9.7,94.8,4.0,71.8,20,74.2,5.4,100.0,Excelling
+STU-1062,Data Science,Reading/Writing,7.1,78.0,3.47,50.9,5,86.3,4.2,100.0,Excelling
+STU-1063,Literature,Reading/Writing,8.3,95.4,2.61,75.4,9,53.0,8.9,100.0,Excelling
+STU-1064,Physics,Auditory,10.9,86.6,3.53,54.6,18,55.7,8.0,100.0,Excelling
+STU-1065,Mathematics,Auditory,9.3,80.4,2.8,92.5,14,45.5,5.8,100.0,Excelling
+STU-1066,Mathematics,Auditory,8.2,86.2,2.73,100.0,9,74.5,3.8,100.0,Excelling
+STU-1067,Physics,Auditory,8.3,100.0,3.5,66.0,6,58.3,5.5,100.0,Excelling
+STU-1068,Computer Science,Auditory,5.0,100.0,3.02,82.5,1,68.6,6.9,100.0,Excelling
+STU-1069,Literature,Auditory,1.4,82.8,3.15,67.1,2,83.3,9.3,100.0,Excelling
+STU-1070,Mathematics,Reading/Writing,6.7,83.9,3.01,68.6,4,65.0,4.9,100.0,Excelling
+STU-1071,Literature,Visual,3.8,94.9,3.19,89.6,17,77.2,6.8,100.0,Excelling
+STU-1072,Computer Science,Reading/Writing,6.3,71.9,3.23,77.4,14,69.8,8.4,100.0,Excelling
+STU-1073,Mathematics,Visual,12.1,86.0,1.93,100.0,10,83.4,2.2,100.0,Excelling
+STU-1074,Computer Science,Auditory,4.0,81.7,3.37,70.8,17,80.7,9.1,100.0,Excelling
+STU-1075,Mathematics,Kinesthetic,1.8,85.8,2.46,93.0,4,64.3,4.6,100.0,Excelling
+STU-1076,Physics,Kinesthetic,4.7,72.0,2.21,79.5,5,71.6,7.7,100.0,Excelling
+STU-1077,Computer Science,Reading/Writing,4.8,62.9,2.97,89.9,9,88.6,7.5,100.0,Excelling
+STU-1078,Physics,Reading/Writing,9.6,57.1,3.05,71.3,20,79.5,9.2,100.0,Excelling
+STU-1079,Physics,Visual,8.2,68.6,2.62,77.3,13,54.4,8.1,100.0,Excelling
+STU-1080,Mathematics,Auditory,11.2,76.5,3.46,76.3,18,83.2,2.2,100.0,Excelling
+STU-1081,Mathematics,Reading/Writing,9.6,78.5,2.26,65.5,6,58.8,5.4,100.0,Excelling
+STU-1082,Mathematics,Kinesthetic,6.3,100.0,2.78,87.9,18,93.8,7.3,100.0,Excelling
+STU-1083,Mathematics,Reading/Writing,11.6,95.3,2.68,87.8,2,88.3,6.6,100.0,Excelling
+STU-1084,Mathematics,Kinesthetic,3.2,70.5,2.97,86.9,5,78.1,8.0,100.0,Excelling
+STU-1085,Computer Science,Auditory,1.3,86.2,3.15,100.0,11,76.2,8.6,100.0,Excelling
+STU-1086,Physics,Visual,2.2,77.1,2.45,99.7,2,71.1,8.2,100.0,Excelling
+STU-1087,Computer Science,Visual,10.4,78.6,3.4,72.4,19,83.5,6.6,100.0,Excelling
+STU-1088,Computer Science,Reading/Writing,7.0,84.2,3.03,83.6,19,68.8,3.3,100.0,Excelling
+STU-1089,Physics,Reading/Writing,3.1,89.4,1.96,68.6,12,77.3,6.1,100.0,Excelling
+STU-1090,Physics,Auditory,7.5,77.9,1.92,78.4,7,86.2,7.8,100.0,Excelling
+STU-1091,Computer Science,Kinesthetic,3.0,94.8,2.99,69.0,3,66.1,4.8,100.0,Excelling
+STU-1092,Computer Science,Reading/Writing,10.1,68.3,2.88,100.0,13,65.4,8.3,100.0,Excelling
+STU-1093,Physics,Auditory,6.8,82.1,2.94,83.5,12,57.3,8.8,100.0,Excelling
+STU-1094,Mathematics,Visual,6.0,100.0,2.98,74.7,16,59.1,7.3,100.0,Excelling
+STU-1095,Physics,Reading/Writing,4.9,84.7,3.12,95.9,13,48.4,1.0,100.0,Excelling
+STU-1096,Literature,Reading/Writing,9.2,99.2,3.52,45.4,3,84.2,4.4,100.0,Excelling
+STU-1097,Computer Science,Visual,5.7,83.1,2.39,47.8,3,99.3,10.0,100.0,Excelling
+STU-1098,Mathematics,Auditory,2.1,89.0,2.36,89.9,17,94.0,5.9,100.0,Excelling
+STU-1099,Data Science,Auditory,2.5,81.3,2.4,78.9,4,51.2,3.0,96.9,Excelling
+STU-1100,Mathematics,Reading/Writing,13.5,80.0,3.16,81.8,20,84.1,9.5,100.0,Excelling
+STU-1101,Mathematics,Visual,12.8,72.6,3.68,58.1,3,93.9,7.0,100.0,Excelling
+STU-1102,Mathematics,Kinesthetic,10.1,87.2,2.76,77.7,16,67.6,9.2,100.0,Excelling
+STU-1103,Literature,Auditory,4.5,71.8,1.62,100.0,21,75.4,7.6,100.0,Excelling
+STU-1104,Literature,Auditory,13.6,90.0,2.06,90.4,10,45.9,7.9,100.0,Excelling
+STU-1105,Physics,Visual,11.1,95.0,2.54,80.5,2,77.7,7.7,100.0,Excelling
+STU-1106,Data Science,Kinesthetic,10.3,86.4,2.69,71.4,19,59.1,8.4,100.0,Excelling
+STU-1107,Data Science,Visual,6.8,78.6,2.78,72.1,4,76.8,10.0,100.0,Excelling
+STU-1108,Data Science,Kinesthetic,4.5,87.4,3.02,46.1,12,52.1,8.9,100.0,Excelling
+STU-1109,Physics,Auditory,2.3,78.3,2.83,81.9,21,81.6,3.8,100.0,Excelling
+STU-1110,Literature,Kinesthetic,12.7,93.2,3.58,90.7,16,88.3,7.9,100.0,Excelling
+STU-1111,Data Science,Visual,6.9,60.0,2.63,54.4,1,63.0,9.3,100.0,Excelling
+STU-1112,Mathematics,Visual,3.6,78.0,2.53,68.1,18,58.1,9.4,100.0,Excelling
+STU-1113,Computer Science,Kinesthetic,5.0,58.1,3.26,60.6,4,43.8,6.1,92.8,Excelling
+STU-1114,Literature,Kinesthetic,8.5,64.1,2.16,63.5,16,70.3,9.3,100.0,Excelling
+STU-1115,Physics,Reading/Writing,3.3,98.4,3.21,78.8,14,65.9,8.9,100.0,Excelling
+STU-1116,Computer Science,Visual,12.1,92.7,3.06,46.7,7,52.3,10.0,100.0,Excelling
+STU-1117,Literature,Kinesthetic,10.9,73.4,2.92,87.2,9,80.3,5.5,100.0,Excelling
+STU-1118,Data Science,Auditory,10.4,64.0,3.87,89.3,3,67.7,6.0,100.0,Excelling
+STU-1119,Physics,Kinesthetic,6.6,46.4,2.66,74.2,21,58.9,6.4,100.0,Excelling
+STU-1120,Physics,Kinesthetic,9.2,75.5,4.0,40.8,6,66.2,6.0,100.0,Excelling
+STU-1121,Mathematics,Kinesthetic,8.6,100.0,2.88,63.1,7,89.0,5.2,100.0,Excelling
+STU-1122,Computer Science,Reading/Writing,9.4,87.2,2.3,96.5,11,82.4,1.5,100.0,Excelling
+STU-1123,Physics,Reading/Writing,2.1,75.3,3.04,36.3,15,72.2,6.1,100.0,Excelling
+STU-1124,Literature,Reading/Writing,6.4,87.6,2.41,72.8,11,82.7,7.7,100.0,Excelling
+STU-1125,Computer Science,Visual,1.5,63.3,2.59,60.3,11,57.7,6.0,98.8,Excelling
+STU-1126,Mathematics,Auditory,7.4,78.4,3.22,90.1,13,74.5,10.0,100.0,Excelling
+STU-1127,Physics,Reading/Writing,5.3,83.2,3.31,67.9,19,76.1,7.0,100.0,Excelling
+STU-1128,Literature,Kinesthetic,2.9,81.0,2.66,84.1,9,67.4,9.6,100.0,Excelling
+STU-1129,Physics,Reading/Writing,2.3,91.5,3.54,86.5,18,80.1,7.5,100.0,Excelling
+STU-1130,Computer Science,Reading/Writing,8.6,86.1,3.64,100.0,17,63.1,8.7,100.0,Excelling
+STU-1131,Data Science,Visual,3.2,90.0,3.79,75.0,21,81.1,7.6,100.0,Excelling
+STU-1132,Data Science,Auditory,13.0,73.7,3.29,83.6,20,81.7,9.7,100.0,Excelling
+STU-1133,Computer Science,Reading/Writing,8.6,92.8,3.75,55.7,17,33.2,7.1,100.0,Excelling
+STU-1134,Literature,Kinesthetic,5.5,100.0,1.97,95.9,6,90.7,8.0,100.0,Excelling
+STU-1135,Physics,Auditory,8.7,70.4,2.83,66.6,17,31.3,7.7,100.0,Excelling
+STU-1136,Mathematics,Visual,1.3,71.3,2.52,69.6,16,65.4,6.4,99.2,Excelling
+STU-1137,Physics,Auditory,13.5,98.0,3.07,77.7,7,88.4,7.8,100.0,Excelling
+STU-1138,Literature,Visual,7.3,79.7,2.69,54.6,15,69.6,10.0,100.0,Excelling
+STU-1139,Computer Science,Reading/Writing,11.2,98.8,2.91,81.4,6,53.5,6.5,100.0,Excelling
+STU-1140,Physics,Reading/Writing,2.1,76.7,4.0,92.5,11,58.7,7.8,100.0,Excelling
+STU-1141,Data Science,Kinesthetic,7.3,99.5,2.91,82.4,17,88.4,9.5,100.0,Excelling
+STU-1142,Data Science,Kinesthetic,7.4,83.6,3.23,54.2,4,47.1,9.3,100.0,Excelling
+STU-1143,Literature,Visual,13.2,85.1,2.87,76.1,8,89.8,7.0,100.0,Excelling
+STU-1144,Mathematics,Visual,8.4,100.0,3.04,89.1,17,73.2,2.2,100.0,Excelling
+STU-1145,Physics,Auditory,7.2,77.7,3.0,49.8,10,57.3,8.0,100.0,Excelling
+STU-1146,Physics,Visual,4.5,70.7,3.25,61.9,21,65.8,2.6,100.0,Excelling
+STU-1147,Mathematics,Kinesthetic,5.3,76.6,3.64,91.1,1,59.8,9.9,100.0,Excelling
+STU-1148,Data Science,Visual,7.8,87.4,3.91,82.1,16,86.1,7.3,100.0,Excelling
+STU-1149,Mathematics,Visual,6.7,63.2,3.17,84.2,18,84.3,9.0,100.0,Excelling
+STU-1150,Physics,Kinesthetic,1.3,89.6,3.32,100.0,20,49.9,5.2,100.0,Excelling
+STU-1151,Computer Science,Kinesthetic,11.7,75.5,2.37,85.0,4,68.3,3.9,100.0,Excelling
+STU-1152,Mathematics,Visual,12.7,95.8,2.95,87.9,21,61.9,7.5,100.0,Excelling
+STU-1153,Literature,Auditory,2.8,53.3,3.52,100.0,9,92.1,6.9,100.0,Excelling
+STU-1154,Computer Science,Reading/Writing,8.2,72.6,3.48,74.8,8,55.1,6.0,100.0,Excelling
+STU-1155,Computer Science,Reading/Writing,2.4,61.8,3.12,66.0,8,96.5,7.2,100.0,Excelling
+STU-1156,Literature,Kinesthetic,9.7,72.1,3.49,84.4,14,73.5,10.0,100.0,Excelling
+STU-1157,Literature,Auditory,4.7,85.0,3.27,84.6,14,57.7,8.7,100.0,Excelling
+STU-1158,Mathematics,Visual,9.6,79.8,3.66,70.1,10,64.5,9.1,100.0,Excelling
+STU-1159,Computer Science,Auditory,10.5,79.0,3.16,62.5,2,62.8,8.7,100.0,Excelling
+STU-1160,Data Science,Reading/Writing,11.0,80.1,2.8,100.0,21,56.2,10.0,100.0,Excelling
+STU-1161,Data Science,Reading/Writing,2.4,84.4,3.18,82.9,5,75.3,6.6,100.0,Excelling
+STU-1162,Literature,Reading/Writing,12.9,69.9,1.5,67.0,2,56.8,2.9,97.8,Excelling
+STU-1163,Physics,Kinesthetic,4.0,90.5,3.21,91.7,13,43.5,6.6,100.0,Excelling
+STU-1164,Mathematics,Kinesthetic,1.5,90.0,1.5,76.4,9,68.7,8.6,91.9,Excelling
+STU-1165,Literature,Auditory,8.2,86.6,2.05,74.2,13,48.8,5.1,100.0,Excelling
+STU-1166,Mathematics,Auditory,5.8,88.7,3.25,86.4,19,63.5,6.6,100.0,Excelling
+STU-1167,Mathematics,Reading/Writing,11.8,85.6,3.26,58.6,3,61.3,5.6,100.0,Excelling
+STU-1168,Data Science,Auditory,11.5,100.0,2.36,83.3,6,61.8,10.0,100.0,Excelling
+STU-1169,Data Science,Auditory,5.1,81.0,2.61,100.0,11,100.0,8.5,100.0,Excelling
+STU-1170,Mathematics,Visual,13.4,78.3,3.75,85.0,17,74.8,8.3,100.0,Excelling
+STU-1171,Mathematics,Auditory,4.8,73.0,2.73,72.4,13,77.4,8.2,100.0,Excelling
+STU-1172,Physics,Reading/Writing,7.7,69.6,4.0,70.4,9,49.1,6.9,100.0,Excelling
+STU-1173,Computer Science,Kinesthetic,4.3,67.1,3.0,71.8,13,64.8,7.4,100.0,Excelling
+STU-1174,Data Science,Kinesthetic,13.2,71.3,3.22,74.2,21,77.0,4.6,100.0,Excelling
+STU-1175,Physics,Auditory,3.1,81.2,3.89,72.3,11,59.7,2.6,100.0,Excelling
+STU-1176,Physics,Visual,1.6,86.0,3.07,91.7,19,86.7,7.3,100.0,Excelling
+STU-1177,Physics,Visual,6.7,82.6,2.45,52.0,17,57.2,7.6,100.0,Excelling
+STU-1178,Computer Science,Auditory,13.9,72.8,2.94,90.9,7,70.0,9.4,100.0,Excelling
+STU-1179,Computer Science,Reading/Writing,12.6,92.8,2.98,72.3,6,65.8,10.0,100.0,Excelling
+STU-1180,Data Science,Kinesthetic,10.7,90.9,2.25,83.7,17,76.3,10.0,100.0,Excelling
+STU-1181,Physics,Kinesthetic,12.6,80.1,2.86,61.1,5,65.0,5.0,100.0,Excelling
+STU-1182,Physics,Visual,12.6,74.2,2.59,97.9,8,70.2,6.3,100.0,Excelling
+STU-1183,Physics,Reading/Writing,7.7,88.6,3.51,96.7,5,70.7,8.0,100.0,Excelling
+STU-1184,Computer Science,Auditory,5.1,84.3,3.02,92.4,13,63.7,10.0,100.0,Excelling
+STU-1185,Literature,Visual,11.0,64.6,2.84,55.3,7,80.8,10.0,100.0,Excelling
+STU-1186,Physics,Reading/Writing,9.6,81.2,2.94,90.4,14,77.3,9.2,100.0,Excelling
+STU-1187,Data Science,Visual,5.9,85.1,3.12,84.1,20,72.8,6.2,100.0,Excelling
+STU-1188,Literature,Auditory,2.2,71.2,3.34,53.9,18,68.0,5.2,99.0,Excelling
+STU-1189,Literature,Reading/Writing,10.7,84.3,2.45,77.6,20,85.2,8.6,100.0,Excelling
+STU-1190,Data Science,Auditory,4.4,64.5,2.43,83.5,1,70.7,4.8,100.0,Excelling
+STU-1191,Data Science,Reading/Writing,13.2,98.0,3.61,86.3,10,69.7,6.5,100.0,Excelling
+STU-1192,Physics,Auditory,4.1,97.0,2.77,80.7,5,75.5,6.8,100.0,Excelling
+STU-1193,Data Science,Kinesthetic,2.6,79.0,2.22,82.4,20,97.8,10.0,100.0,Excelling
+STU-1194,Computer Science,Visual,11.8,86.4,3.24,100.0,15,55.2,6.3,100.0,Excelling
+STU-1195,Data Science,Visual,3.0,53.1,3.25,96.4,7,84.8,2.1,97.1,Excelling
+STU-1196,Mathematics,Reading/Writing,3.3,68.1,2.16,35.0,12,47.5,8.0,85.9,Excelling
+STU-1197,Literature,Auditory,8.8,78.5,3.13,73.2,13,77.0,5.6,100.0,Excelling
+STU-1198,Computer Science,Reading/Writing,12.4,69.1,3.4,75.5,11,96.1,7.1,100.0,Excelling
+STU-1199,Data Science,Visual,3.6,90.6,3.21,51.7,10,80.8,6.8,100.0,Excelling
+STU-1200,Mathematics,Reading/Writing,5.0,100.0,3.35,79.4,2,76.4,6.5,100.0,Excelling
+STU-1201,Mathematics,Kinesthetic,11.1,67.9,2.23,96.7,10,66.2,8.6,100.0,Excelling
+STU-1202,Literature,Visual,13.6,72.0,3.18,61.7,8,74.4,3.9,100.0,Excelling
+STU-1203,Literature,Auditory,7.5,84.8,2.83,83.0,18,70.5,6.0,100.0,Excelling
+STU-1204,Computer Science,Kinesthetic,2.9,100.0,2.73,64.3,19,63.0,8.4,100.0,Excelling
+STU-1205,Mathematics,Reading/Writing,1.2,67.3,3.48,67.9,16,69.9,5.8,100.0,Excelling
+STU-1206,Literature,Visual,4.0,85.0,3.81,100.0,1,76.8,3.8,100.0,Excelling
+STU-1207,Literature,Visual,2.7,100.0,3.99,69.9,18,63.3,8.3,100.0,Excelling
+STU-1208,Mathematics,Kinesthetic,9.8,62.2,3.72,84.9,9,62.7,9.2,100.0,Excelling
+STU-1209,Data Science,Kinesthetic,2.6,66.6,2.94,49.9,9,55.0,6.9,88.9,Excelling
+STU-1210,Computer Science,Auditory,7.6,76.9,3.19,100.0,20,79.5,3.1,100.0,Excelling
+STU-1211,Data Science,Auditory,10.0,75.8,3.42,87.0,19,81.6,8.4,100.0,Excelling
+STU-1212,Physics,Kinesthetic,8.6,91.8,3.07,75.3,2,77.2,3.7,100.0,Excelling
+STU-1213,Mathematics,Visual,3.6,84.9,3.07,86.6,8,87.5,7.6,100.0,Excelling
+STU-1214,Computer Science,Visual,11.5,60.7,3.45,56.9,16,75.2,5.2,100.0,Excelling
+STU-1215,Physics,Kinesthetic,10.3,88.2,2.97,95.7,12,79.5,4.7,100.0,Excelling
+STU-1216,Data Science,Visual,10.6,75.1,2.6,73.1,6,78.3,6.1,100.0,Excelling
+STU-1217,Mathematics,Kinesthetic,2.7,97.3,2.77,74.9,12,72.7,6.6,100.0,Excelling
+STU-1218,Literature,Auditory,2.6,74.5,3.35,70.6,19,66.6,5.7,100.0,Excelling
+STU-1219,Data Science,Kinesthetic,13.1,74.4,3.0,69.3,5,100.0,8.2,100.0,Excelling
+STU-1220,Literature,Visual,6.2,88.5,3.19,88.4,16,67.7,6.1,100.0,Excelling
+STU-1221,Literature,Kinesthetic,4.9,91.2,3.37,81.8,16,64.7,9.0,100.0,Excelling
+STU-1222,Mathematics,Visual,7.4,87.4,2.79,87.8,19,80.1,7.6,100.0,Excelling
+STU-1223,Mathematics,Visual,9.6,61.8,3.42,77.9,7,77.5,5.6,100.0,Excelling
+STU-1224,Data Science,Reading/Writing,13.4,88.5,3.21,85.7,5,54.3,5.3,100.0,Excelling
+STU-1225,Mathematics,Reading/Writing,4.7,69.6,2.32,71.7,12,89.7,3.7,96.6,Excelling
+STU-1226,Mathematics,Kinesthetic,13.0,84.8,3.79,100.0,12,72.7,7.6,100.0,Excelling
+STU-1227,Physics,Visual,1.3,64.9,2.72,54.5,9,58.4,6.3,96.5,Excelling
+STU-1228,Literature,Visual,8.2,87.4,2.09,96.9,17,90.6,2.3,100.0,Excelling
+STU-1229,Data Science,Reading/Writing,9.2,72.3,2.43,98.5,17,82.8,5.9,100.0,Excelling
+STU-1230,Physics,Kinesthetic,2.4,66.6,2.44,65.2,6,56.3,5.2,96.9,Excelling
+STU-1231,Mathematics,Auditory,2.8,90.6,3.03,100.0,17,98.9,10.0,100.0,Excelling
+STU-1232,Computer Science,Kinesthetic,6.4,84.9,2.85,92.9,5,83.2,3.6,100.0,Excelling
+STU-1233,Data Science,Kinesthetic,13.6,74.6,2.81,92.6,9,73.9,4.1,100.0,Excelling
+STU-1234,Mathematics,Kinesthetic,8.7,99.4,3.34,78.4,1,96.3,9.2,100.0,Excelling
+STU-1235,Physics,Reading/Writing,13.1,76.7,3.19,74.7,8,76.2,9.7,100.0,Excelling
+STU-1236,Mathematics,Reading/Writing,11.5,82.4,3.17,74.9,21,73.6,5.5,100.0,Excelling
+STU-1237,Computer Science,Reading/Writing,7.1,85.2,3.23,83.9,10,64.8,5.7,100.0,Excelling
+STU-1238,Computer Science,Reading/Writing,11.2,74.6,3.34,99.0,15,82.1,8.2,100.0,Excelling
+STU-1239,Data Science,Reading/Writing,1.2,87.7,1.84,80.7,3,80.7,2.3,92.9,Excelling
+STU-1240,Literature,Reading/Writing,2.4,75.6,2.8,64.3,14,74.2,3.3,99.7,Excelling
+STU-1241,Mathematics,Auditory,11.8,77.1,1.8,90.4,8,62.9,6.4,100.0,Excelling
+STU-1242,Data Science,Reading/Writing,11.4,98.4,3.02,91.8,16,75.8,10.0,100.0,Excelling
+STU-1243,Data Science,Kinesthetic,4.0,69.5,3.0,87.8,20,73.0,6.1,100.0,Excelling
+STU-1244,Literature,Kinesthetic,7.9,53.0,3.58,89.2,12,55.3,7.2,100.0,Excelling
+STU-1245,Literature,Reading/Writing,8.9,100.0,3.65,73.9,3,53.4,9.3,100.0,Excelling
+STU-1246,Mathematics,Visual,12.3,100.0,3.11,64.1,10,81.9,10.0,100.0,Excelling
+STU-1247,Data Science,Reading/Writing,8.8,77.1,2.72,65.0,3,37.6,5.8,100.0,Excelling
+STU-1248,Physics,Auditory,6.4,58.8,3.27,53.5,10,76.9,7.0,100.0,Excelling
+STU-1249,Mathematics,Visual,5.9,78.3,2.71,81.6,2,67.3,10.0,100.0,Excelling
+STU-1250,Computer Science,Visual,6.5,78.6,3.0,76.7,14,92.3,4.0,100.0,Excelling
+STU-1251,Literature,Reading/Writing,9.5,79.7,3.54,71.4,7,67.1,9.1,100.0,Excelling
+STU-1252,Physics,Kinesthetic,12.3,68.6,2.69,33.7,5,83.2,5.0,100.0,Excelling
+STU-1253,Computer Science,Reading/Writing,6.9,89.0,3.44,59.3,1,68.4,7.2,100.0,Excelling
+STU-1254,Computer Science,Auditory,4.2,88.3,3.37,94.8,19,75.6,6.5,100.0,Excelling
+STU-1255,Literature,Visual,4.1,64.1,2.47,68.0,18,84.3,5.1,99.6,Excelling
+STU-1256,Computer Science,Reading/Writing,10.7,90.4,3.54,83.4,18,67.5,5.0,100.0,Excelling
+STU-1257,Mathematics,Visual,11.6,100.0,3.38,57.1,2,88.0,7.6,100.0,Excelling
+STU-1258,Physics,Kinesthetic,2.4,84.1,3.06,99.6,8,60.1,9.0,100.0,Excelling
+STU-1259,Literature,Kinesthetic,1.9,78.0,2.58,75.8,21,78.1,6.7,100.0,Excelling
+STU-1260,Mathematics,Kinesthetic,8.7,80.3,2.53,82.4,13,86.9,7.1,100.0,Excelling
+STU-1261,Computer Science,Auditory,2.9,89.4,2.7,100.0,3,83.2,8.1,100.0,Excelling
+STU-1262,Physics,Visual,11.7,61.2,3.3,100.0,3,100.0,5.1,100.0,Excelling
+STU-1263,Mathematics,Auditory,5.0,84.0,2.47,73.4,6,63.3,8.5,100.0,Excelling
+STU-1264,Data Science,Kinesthetic,2.9,77.3,3.24,69.1,21,54.7,8.6,100.0,Excelling
+STU-1265,Computer Science,Visual,13.0,100.0,2.32,73.1,4,60.1,10.0,100.0,Excelling
+STU-1266,Mathematics,Kinesthetic,3.2,79.9,2.89,85.6,19,83.2,6.2,100.0,Excelling
+STU-1267,Computer Science,Visual,4.7,100.0,3.06,76.4,15,81.0,6.1,100.0,Excelling
+STU-1268,Literature,Visual,3.0,68.8,4.0,72.1,20,75.4,8.5,100.0,Excelling
+STU-1269,Literature,Visual,2.5,89.0,2.24,100.0,18,58.3,8.6,100.0,Excelling
+STU-1270,Physics,Kinesthetic,1.3,85.8,3.81,76.3,7,84.7,5.9,100.0,Excelling
+STU-1271,Physics,Reading/Writing,1.7,71.6,3.08,100.0,18,56.9,6.2,100.0,Excelling
+STU-1272,Literature,Auditory,3.3,84.1,3.23,79.4,4,90.2,8.1,100.0,Excelling
+STU-1273,Mathematics,Reading/Writing,1.7,96.6,3.07,100.0,7,100.0,5.3,100.0,Excelling
+STU-1274,Data Science,Reading/Writing,8.7,78.1,3.24,83.4,5,79.1,6.2,100.0,Excelling
+STU-1275,Data Science,Reading/Writing,9.8,61.7,2.92,92.4,3,82.2,7.2,100.0,Excelling
+STU-1276,Data Science,Reading/Writing,6.1,81.8,3.8,67.1,2,67.1,9.0,100.0,Excelling
+STU-1277,Computer Science,Visual,5.1,71.2,2.75,65.2,4,48.7,5.8,100.0,Excelling
+STU-1278,Data Science,Auditory,7.6,77.9,3.62,84.9,3,65.6,3.3,100.0,Excelling
+STU-1279,Data Science,Reading/Writing,12.4,81.0,2.65,92.8,8,58.7,3.2,100.0,Excelling
+STU-1280,Literature,Visual,12.1,61.5,2.97,78.6,2,53.7,4.5,100.0,Excelling
+STU-1281,Mathematics,Auditory,1.6,62.6,2.41,58.7,2,98.1,4.4,84.6,Excelling
+STU-1282,Data Science,Visual,3.4,87.8,3.25,57.6,21,77.8,6.7,100.0,Excelling
+STU-1283,Literature,Kinesthetic,4.1,75.7,3.79,56.6,2,79.3,4.6,100.0,Excelling
+STU-1284,Computer Science,Visual,4.2,51.2,2.96,51.5,2,69.7,5.6,94.2,Excelling
+STU-1285,Data Science,Visual,8.4,91.4,2.89,79.6,1,71.6,5.5,100.0,Excelling
+STU-1286,Mathematics,Reading/Writing,6.4,85.3,2.39,94.9,3,87.5,6.1,100.0,Excelling
+STU-1287,Data Science,Visual,1.6,73.4,2.87,77.8,12,73.5,9.6,100.0,Excelling
+STU-1288,Data Science,Auditory,5.9,66.2,2.12,44.1,18,81.4,8.3,100.0,Excelling
+STU-1289,Mathematics,Auditory,7.8,92.0,2.5,75.1,16,71.3,7.0,100.0,Excelling
+STU-1290,Mathematics,Visual,2.3,86.2,3.12,75.6,13,69.2,6.1,100.0,Excelling
+STU-1291,Data Science,Kinesthetic,11.8,100.0,3.73,100.0,2,54.3,6.1,100.0,Excelling
+STU-1292,Computer Science,Reading/Writing,1.7,87.0,4.0,56.1,17,46.3,7.7,100.0,Excelling
+STU-1293,Physics,Visual,13.0,86.7,2.68,72.1,1,70.3,8.2,100.0,Excelling
+STU-1294,Mathematics,Reading/Writing,2.3,80.0,3.79,100.0,14,74.8,5.2,100.0,Excelling
+STU-1295,Literature,Reading/Writing,12.0,91.8,3.13,84.7,9,56.0,7.1,100.0,Excelling
+STU-1296,Physics,Reading/Writing,12.7,89.5,2.92,86.4,19,73.5,2.9,100.0,Excelling
+STU-1297,Literature,Reading/Writing,13.7,97.0,3.24,79.7,7,74.8,7.4,100.0,Excelling
+STU-1298,Mathematics,Kinesthetic,11.4,75.7,3.03,82.9,14,43.8,8.5,100.0,Excelling
+STU-1299,Computer Science,Auditory,11.1,76.8,3.06,89.7,10,61.2,6.4,100.0,Excelling
+STU-1300,Data Science,Auditory,9.4,76.3,2.78,65.9,11,79.7,10.0,100.0,Excelling
+STU-1301,Data Science,Reading/Writing,11.1,91.5,2.23,91.2,20,79.4,5.2,100.0,Excelling
+STU-1302,Data Science,Kinesthetic,2.7,100.0,2.15,57.4,15,57.8,7.4,100.0,Excelling
+STU-1303,Literature,Reading/Writing,8.0,76.5,3.36,82.9,9,76.2,6.9,100.0,Excelling
+STU-1304,Literature,Visual,7.7,76.9,2.85,80.7,10,88.3,6.8,100.0,Excelling
+STU-1305,Mathematics,Auditory,12.1,85.8,2.67,68.8,15,84.9,6.8,100.0,Excelling
+STU-1306,Computer Science,Reading/Writing,7.0,79.1,3.0,77.7,8,72.7,7.2,100.0,Excelling
+STU-1307,Literature,Visual,6.0,93.4,3.44,68.7,4,67.4,8.7,100.0,Excelling
+STU-1308,Physics,Kinesthetic,9.3,55.0,3.1,61.9,10,65.2,9.8,100.0,Excelling
+STU-1309,Literature,Kinesthetic,4.5,72.1,2.64,72.7,2,80.5,7.0,100.0,Excelling
+STU-1310,Physics,Kinesthetic,2.8,72.6,3.67,61.4,4,76.7,8.6,100.0,Excelling
+STU-1311,Mathematics,Visual,7.2,54.2,3.87,82.8,9,82.8,5.6,100.0,Excelling
+STU-1312,Physics,Reading/Writing,6.4,70.4,3.27,60.7,17,75.8,8.5,100.0,Excelling
+STU-1313,Literature,Reading/Writing,4.0,71.0,3.54,88.7,17,85.5,5.5,100.0,Excelling
+STU-1314,Data Science,Reading/Writing,5.8,79.6,3.68,60.3,6,75.3,9.2,100.0,Excelling
+STU-1315,Mathematics,Kinesthetic,5.8,95.4,3.62,69.5,9,85.0,10.0,100.0,Excelling
+STU-1316,Computer Science,Auditory,5.3,79.1,3.34,68.6,4,86.2,6.8,100.0,Excelling
+STU-1317,Literature,Reading/Writing,5.9,69.6,3.33,97.9,16,62.7,2.6,100.0,Excelling
+STU-1318,Literature,Reading/Writing,9.9,81.3,3.29,83.0,6,48.7,5.9,100.0,Excelling
+STU-1319,Data Science,Kinesthetic,4.9,94.6,2.4,74.8,17,95.6,9.5,100.0,Excelling
+STU-1320,Mathematics,Kinesthetic,13.3,70.3,3.39,85.5,18,77.6,8.1,100.0,Excelling
+STU-1321,Data Science,Auditory,12.9,71.1,2.25,46.4,15,50.0,7.5,100.0,Excelling
+STU-1322,Literature,Kinesthetic,7.3,88.7,2.56,77.4,7,64.0,9.0,100.0,Excelling
+STU-1323,Data Science,Visual,5.3,79.3,3.72,100.0,21,84.8,8.0,100.0,Excelling
+STU-1324,Physics,Auditory,8.0,89.8,3.46,80.0,15,70.1,9.4,100.0,Excelling
+STU-1325,Physics,Reading/Writing,12.0,81.8,3.82,79.0,14,66.8,8.8,100.0,Excelling
+STU-1326,Computer Science,Visual,9.5,90.4,2.85,86.2,18,93.6,10.0,100.0,Excelling
+STU-1327,Computer Science,Auditory,11.5,69.6,2.37,91.4,19,59.3,7.7,100.0,Excelling
+STU-1328,Data Science,Reading/Writing,7.9,81.9,2.87,48.0,2,62.8,8.8,100.0,Excelling
+STU-1329,Mathematics,Reading/Writing,9.2,79.5,3.06,52.8,19,77.0,6.4,100.0,Excelling
+STU-1330,Mathematics,Visual,4.7,67.4,3.04,81.2,17,79.5,5.8,100.0,Excelling
+STU-1331,Computer Science,Auditory,10.6,63.2,3.62,67.3,5,80.9,10.0,100.0,Excelling
+STU-1332,Data Science,Visual,3.6,90.2,2.8,97.7,7,86.8,7.4,100.0,Excelling
+STU-1333,Data Science,Reading/Writing,10.0,77.8,3.19,73.3,16,76.8,8.6,100.0,Excelling
+STU-1334,Physics,Auditory,12.2,69.7,2.46,49.0,5,80.9,7.2,100.0,Excelling
+STU-1335,Physics,Reading/Writing,2.7,80.8,3.25,59.0,10,70.4,5.8,100.0,Excelling
+STU-1336,Mathematics,Reading/Writing,9.0,95.5,3.0,36.8,15,74.9,7.0,100.0,Excelling
+STU-1337,Computer Science,Kinesthetic,2.2,54.6,2.59,74.5,14,75.5,9.9,96.8,Excelling
+STU-1338,Mathematics,Visual,10.4,64.0,2.87,75.2,20,77.0,8.1,100.0,Excelling
+STU-1339,Data Science,Kinesthetic,2.1,70.9,2.9,71.6,3,84.8,3.6,94.9,Excelling
+STU-1340,Data Science,Visual,13.2,99.5,2.85,94.2,7,81.8,6.6,100.0,Excelling
+STU-1341,Computer Science,Visual,2.8,85.4,3.97,96.0,21,74.6,10.0,100.0,Excelling
+STU-1342,Computer Science,Visual,13.5,91.2,2.95,75.4,12,62.7,6.6,100.0,Excelling
+STU-1343,Computer Science,Visual,11.4,68.3,2.87,46.0,6,74.9,3.4,100.0,Excelling
+STU-1344,Literature,Kinesthetic,8.7,68.6,1.85,87.3,7,73.6,10.0,100.0,Excelling
+STU-1345,Physics,Visual,11.2,87.4,2.51,86.3,8,76.7,8.4,100.0,Excelling
+STU-1346,Data Science,Reading/Writing,11.3,82.7,2.86,82.6,12,100.0,6.9,100.0,Excelling
+STU-1347,Physics,Auditory,13.3,88.6,2.62,92.7,6,66.7,6.3,100.0,Excelling
+STU-1348,Data Science,Visual,4.3,79.7,3.76,60.5,14,79.9,9.2,100.0,Excelling
+STU-1349,Physics,Auditory,8.7,85.3,2.91,100.0,10,89.0,5.9,100.0,Excelling
+STU-1350,Computer Science,Visual,2.2,83.9,3.71,63.6,13,75.4,9.3,100.0,Excelling
+STU-1351,Literature,Auditory,9.0,91.3,3.03,89.2,4,100.0,8.1,100.0,Excelling
+STU-1352,Data Science,Reading/Writing,3.2,91.7,3.02,52.7,14,68.7,7.5,100.0,Excelling
+STU-1353,Data Science,Reading/Writing,8.3,62.6,2.95,64.0,20,78.5,7.3,100.0,Excelling
+STU-1354,Literature,Auditory,8.4,55.0,3.0,100.0,3,62.8,6.7,100.0,Excelling
+STU-1355,Computer Science,Kinesthetic,7.1,94.0,3.95,74.1,7,69.1,9.1,100.0,Excelling
+STU-1356,Mathematics,Reading/Writing,7.8,96.3,1.72,90.6,15,77.5,5.3,100.0,Excelling
+STU-1357,Physics,Auditory,10.9,69.8,1.9,81.6,13,85.8,3.8,100.0,Excelling
+STU-1358,Computer Science,Auditory,11.4,59.7,2.7,76.4,15,78.5,8.2,100.0,Excelling
+STU-1359,Physics,Visual,7.4,83.2,3.01,98.5,12,91.6,8.3,100.0,Excelling
+STU-1360,Computer Science,Kinesthetic,8.8,93.2,3.38,74.5,15,72.7,8.0,100.0,Excelling
+STU-1361,Computer Science,Kinesthetic,13.1,100.0,3.26,51.3,13,69.3,7.8,100.0,Excelling
+STU-1362,Computer Science,Auditory,2.6,88.2,2.79,66.0,2,100.0,6.4,100.0,Excelling
+STU-1363,Computer Science,Reading/Writing,2.5,77.5,3.56,86.3,16,79.5,8.6,100.0,Excelling
+STU-1364,Data Science,Reading/Writing,2.1,71.3,3.57,83.9,10,63.9,6.9,100.0,Excelling
+STU-1365,Physics,Reading/Writing,9.6,82.1,3.1,54.5,2,64.3,6.0,100.0,Excelling
+STU-1366,Physics,Visual,6.4,78.4,3.53,67.1,9,60.8,6.4,100.0,Excelling
+STU-1367,Mathematics,Kinesthetic,11.1,69.8,3.15,69.3,10,87.1,10.0,100.0,Excelling
+STU-1368,Physics,Kinesthetic,9.7,100.0,2.69,72.5,2,68.9,3.5,100.0,Excelling
+STU-1369,Mathematics,Kinesthetic,5.3,100.0,3.38,57.4,21,75.8,8.0,100.0,Excelling
+STU-1370,Computer Science,Kinesthetic,12.7,95.6,3.06,68.6,5,73.1,3.6,100.0,Excelling
+STU-1371,Physics,Kinesthetic,10.9,70.9,3.0,67.1,7,84.2,6.8,100.0,Excelling
+STU-1372,Mathematics,Reading/Writing,4.5,92.3,3.81,89.6,10,62.1,6.1,100.0,Excelling
+STU-1373,Computer Science,Visual,5.7,89.7,1.65,90.1,18,58.9,2.8,97.1,Excelling
+STU-1374,Computer Science,Auditory,5.1,87.3,2.22,75.8,16,77.1,7.8,100.0,Excelling
+STU-1375,Literature,Visual,3.0,97.0,2.35,72.1,17,82.4,6.2,100.0,Excelling
+STU-1376,Literature,Visual,2.9,89.6,2.8,80.1,5,78.7,2.8,100.0,Excelling
+STU-1377,Mathematics,Kinesthetic,13.2,90.9,2.86,65.8,18,62.7,8.7,100.0,Excelling
+STU-1378,Data Science,Kinesthetic,6.7,89.6,2.17,60.8,18,83.5,9.9,100.0,Excelling
+STU-1379,Data Science,Reading/Writing,6.0,86.1,2.46,63.9,10,63.6,10.0,100.0,Excelling
+STU-1380,Computer Science,Reading/Writing,10.5,60.6,2.53,68.5,12,66.7,7.7,100.0,Excelling
+STU-1381,Physics,Visual,8.2,83.0,4.0,60.5,1,60.8,7.1,100.0,Excelling
+STU-1382,Data Science,Visual,13.2,75.3,3.99,80.4,16,92.2,9.7,100.0,Excelling
+STU-1383,Computer Science,Kinesthetic,11.1,66.6,2.77,88.9,21,82.9,10.0,100.0,Excelling
+STU-1384,Mathematics,Auditory,7.2,100.0,2.8,54.2,10,82.5,9.3,100.0,Excelling
+STU-1385,Computer Science,Reading/Writing,5.9,100.0,2.37,78.4,12,91.5,5.1,100.0,Excelling
+STU-1386,Computer Science,Auditory,13.8,98.3,1.95,74.7,11,100.0,7.4,100.0,Excelling
+STU-1387,Computer Science,Visual,10.3,85.1,2.94,83.1,2,50.1,7.9,100.0,Excelling
+STU-1388,Computer Science,Kinesthetic,13.4,98.2,2.45,77.8,14,63.7,3.4,100.0,Excelling
+STU-1389,Mathematics,Kinesthetic,2.5,82.1,2.95,56.2,16,65.4,7.9,100.0,Excelling
+STU-1390,Literature,Reading/Writing,12.1,84.4,2.12,59.1,20,62.1,10.0,100.0,Excelling
+STU-1391,Mathematics,Auditory,9.3,68.9,2.58,78.4,20,58.9,8.3,100.0,Excelling
+STU-1392,Data Science,Reading/Writing,2.6,86.8,3.08,93.4,11,69.8,9.9,100.0,Excelling
+STU-1393,Data Science,Kinesthetic,8.6,82.7,3.2,44.8,21,57.0,7.4,100.0,Excelling
+STU-1394,Data Science,Reading/Writing,9.9,66.4,3.23,83.2,12,78.7,6.9,100.0,Excelling
+STU-1395,Literature,Auditory,1.2,81.4,2.27,95.8,14,74.7,7.8,100.0,Excelling
+STU-1396,Mathematics,Auditory,6.9,81.0,3.47,75.7,13,80.7,5.4,100.0,Excelling
+STU-1397,Computer Science,Reading/Writing,11.7,100.0,2.56,86.3,21,81.1,5.1,100.0,Excelling
+STU-1398,Mathematics,Auditory,4.8,92.7,3.35,67.5,16,82.4,9.5,100.0,Excelling
+STU-1399,Physics,Reading/Writing,7.0,82.1,2.99,76.2,3,68.8,9.7,100.0,Excelling
+STU-1400,Data Science,Visual,6.8,85.0,2.24,53.7,2,100.0,5.0,98.3,Excelling
